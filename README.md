@@ -8,7 +8,7 @@ This project uses the **BU-4DFE** dataset and a **Random Forest** machine learni
 
 Here is the final result: an interactive app where you can test the trained model. You can select any emotion, and the app will pull a random "unseen" sample from our test data, feed it to the model, and show you if the prediction was correct.
 
-![Facial Expression Tester GUI](gui_screenshot.png)
+![Facial Expression Tester GUI](Images/gui_screenshot.png)  
 
 ## 📊 The Proof: It Works!
 
