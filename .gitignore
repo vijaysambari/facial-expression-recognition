@@ -1,0 +1,10 @@
+# Ignore large data files
+*.pkl
+*.joblib
+*.zip
+
+# Ignore the raw data folder
+extracted_files/
+
+# Ignore Python cache
+__pycache__/
